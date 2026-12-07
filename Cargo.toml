@@ -1,0 +1,27 @@
+[package]
+name = "tiny_tcp"
+version = "0.1.0"
+edition = "2021"
+description = "Userspace IPv4/TCP over a virtual netdev with Reno congestion control"
+license = "MIT"
+readme = "README.md"
+
+[lib]
+name = "tiny_tcp"
+path = "src/lib.rs"
+
+[[bin]]
+name = "echo"
+path = "src/bin/echo.rs"
+
+[[bin]]
+name = "file_xfer"
+path = "src/bin/file_xfer.rs"
+
+[[bin]]
+name = "bench"
+path = "src/bin/bench.rs"
+
+[profile.release]
+lto = true
+codegen-units = 1

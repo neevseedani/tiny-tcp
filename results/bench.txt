@@ -1,0 +1,16 @@
+# tiny-tcp bench (virtual net)
+payload_bytes=65536
+link_delay_ms=5
+
+loss_rate,elapsed_virtual_ms,goodput_kbit_s,peak_cwnd
+0.00,78,6721.64,34304
+0.01,126,4161.02,26489
+0.02,90,5825.42,45096
+0.05,623,841.55,25151
+0.10,2071,253.16,18036
+
+recovery_overhead_virtual_ms (lossy 5% minus lossless, 32 KiB):
+72
+
+wall_ms=6 machine=macos/aarch64
+# host: Apple M4, macOS 26.6.2
